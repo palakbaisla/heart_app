@@ -2,6 +2,8 @@
 
 A Streamlit machine-learning demo that compares Logistic Regression and Decision Tree classifiers on a small set of health measurements. Choose a model, enter the values in the form, and view its predicted class.
 
+**Live app:** [Open the Heart Disease Prediction App](https://palakbaisla-heart-app-app-p7xwwm.streamlit.app/)
+
 ![Heart disease prediction workflow](docs/overview.svg)
 
 > **Not medical advice:** This project is for educational demonstration only. Its output is not a diagnosis or substitute for advice from a qualified healthcare professional.
